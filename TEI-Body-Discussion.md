@@ -1,8 +1,8 @@
 ### TEI Body Discussion
 
-As previously noted, this TEI encoding project made use of elements such as  <persName>, <placeName>, <orgName>, and <date>. 
+As previously noted, this TEI encoding project made use of elements such as  ````<persName>````, ````<placeName>````, ````<orgName>````, and ````<date>````. 
 
- <persName>, which can be found within the <person> element in the index, is used to indicate a proper name, however, this can be seen in multiple forms such as: 
+ ````<persName>````, which can be found within the <person> element in the index, is used to indicate a proper name, however, this can be seen in multiple forms such as: 
 
                 <person xml:id="sede">
                     <persName>Sophye Edelestein</persName>
@@ -13,16 +13,18 @@ As previously noted, this TEI encoding project made use of elements such as  <pe
                         Emanuel Sisterhood and Hadassah.</note>
                 </person>
 
-XML IDs and refs allow for these name variations to be more easily kept track of, and are also utilized in the    placeName and <orgName> elements. 
+XML IDs and refs allow for these name variations to be more easily kept track of, and are also utilized in the    ````<placeName>```` and ````<orgName>```` elements. 
 
  <placeName>, as it name suggests, refers to the name of a place though sometimes the name is not always flat out stated. See below for an example: 
 
- <orgName ref="#tema">Temple Emanuel</orgName> affiliated with the <orgName ref="#uahc">Union of American Hebrew Congregations</orgName>.
-            The <placeName ref="#tema">Temple</placeName> received its charter at a dinner meeting on <date when="1954-03-28">March 28, 1954</date>.
+                <place xml:id="tema">
+                    <placeName>Temple</placeName>
+                    <placeName>Temple Emanuel</placeName>
+                    <idno type="URI">https://temple-emanuel.com</idno>
+                </place>
+In this example, "Temple" is wrapped in the ````<placeName>```` element. Temple could technically refer to a number of things, but in this case, Temple is referring to Temple Emanuel. 
 
-In this example, "Temple" is wrapped in the <placeName> element. Temple could technically refer to a number of things, but in this case, Temple is referring to Temple Emanuel. 
-
-<orgName> refers to various organizations that are discussed throughout the TEI document. Similar to the case with the <persName> element in that different organizations can appear written differently in various locations throughout the document. See below for an example: 
+````<orgName>```` refers to various organizations that are discussed throughout the TEI document. Similar to the case with the ````<persName>```` element in that different organizations can appear written differently in various locations throughout the document. See below for an example: 
 
                 <org xml:id="mvch">
                     <orgName>McAllen-Valley Chapter</orgName>
