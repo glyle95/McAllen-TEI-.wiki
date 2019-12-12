@@ -17,7 +17,8 @@ XML IDs and refs allow for these name variations to be more easily kept track of
 
  <placeName>, as it name suggests, refers to the name of a place though sometimes the name is not always flat out stated. See below for an example: 
 
- The chapter also held its first blood drive in conjunction with the <placeName ref="#tema">Temple</placeName>
+ <orgName ref="#tema">Temple Emanuel</orgName> affiliated with the <orgName ref="#uahc">Union of American Hebrew Congregations</orgName>.
+            The <placeName ref="#tema">Temple</placeName> received its charter at a dinner meeting on <date when="1954-03-28">March 28, 1954</date>.
 
 In this example, "Temple" is wrapped in the <placeName> element. Temple could technically refer to a number of things, but in this case, Temple is referring to Temple Emanuel. 
 
