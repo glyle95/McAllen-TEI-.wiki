@@ -1,15 +1,16 @@
 ### TEI Header Discussion
 
-The file description includes
-<fileDesc>
+The ````<fileDesc>```` contains the ````<titleStmt>````, the ````<publicationStmt>````, and the ````<sourceDesc>````. 
 
-The title statement serves as a title for the TEI encoding project. The document encoded for this project contained a subtitle, which was reflected by including a <title type="main> and <title type="sub">
- <titleStmt>
-      <title type="main">The History of Temple Emanuel: Birth of a Congregation</title>
-      <title type="sub">TEI Encoding of Temple Emanuel 50th Anniversary</title>
-  </titleStmt>
+The ````<titleStmt>```` serves as a title for the TEI encoding project. The document encoded for this project contained a subtitle, which was reflected by including a <title type="main> and <title type="sub">
 
-The publication statement serves to provide the publication information surrounding the TEI document, not necessarily the document that is being encoded. It includes information about the encoder, where the project was produced, when it was produced, and where the original document can be found.
+            <title type="main">The History of Temple Emanuel: Birth of a Congregation</title>
+            <title type="sub">TEI Encoding of Temple Emanuel 50th Anniversary</title>
+         </titleStmt>
+
+The ````<publicationStmt>```` serves to provide the publication information surrounding the TEI document, not necessarily the document that is being encoded. It includes information about the encoder, where the project was produced, when it was produced, and where the original document can be found.
+
+
          <publicationStmt>
             <publisher>Gabrielle Lyle</publisher>
             <pubPlace>College Station, TX</pubPlace>
@@ -18,7 +19,10 @@ The publication statement serves to provide the publication information surround
                <p>This work was provided to the publisher by Temple Emanuel, it can also be found at the Briscoe Center for American History at the University of Texas at Austin.</p>
             </availability>
          </publicationStmt>
-The source description includes the information about the document that is being encoded such as its title, where it was published, when it was published, and which pages are being used in the TEI document. 
+
+The ````<sourceDesc>```` includes the information about the document that is being encoded such as its title, where it was published, when it was published, and which pages are being used in the TEI document. 
+
+
          <sourceDesc>
                   <bibl>
                      <author></author>
@@ -30,3 +34,7 @@ The source description includes the information about the document that is being
                      <biblScope unit="page">12-18</biblScope>
                   </bibl>    
             </sourceDesc>
+
+
+
+
