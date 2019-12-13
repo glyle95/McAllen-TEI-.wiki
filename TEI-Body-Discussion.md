@@ -45,8 +45,8 @@ The ````<date>```` was also utilized throughout the TEI document to indicate spe
 
 These elements can be found in the following path: 
 
-<text>
-<body>
-<div>
-<head>
-<p>
+````<text>````
+````<body>````
+````<div>````
+````<head>````
+````<p>````
